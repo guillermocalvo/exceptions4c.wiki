@@ -1,7 +1,5 @@
 #summary Credits and previous works
 
-# Credits #
-
 I would like to thank **José Antonio Gimeno** for his continued support and advice, and **Miguel Frutos** for his suggestions on the Dispose Pattern.
 
 Also, thanks to **dreamlax** for testing the library on several platforms.
