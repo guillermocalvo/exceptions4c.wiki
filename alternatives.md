@@ -76,6 +76,9 @@ Some different implementations of exception handling systems in C are:
  * [_Complete exception handling for pure C code_](https://github.com/takanuva/ANSI-ISO-C-Exception-Handling)
  By Paulo H. "Taka" Torrens
 
+ * [**OSSP ex**](http://www.ossp.org/pkg/lib/ex/)
+ By Ralf S. Engelschall
+
 ***
 
 ![](http://github.com/guillermocalvo/exceptions4c/raw/master/etc/img/logo/exceptions4c_128.png)
