@@ -1,5 +1,4 @@
 ---
-
 📝: <!--
 title: An exception handling framework for C
 📝: -->
