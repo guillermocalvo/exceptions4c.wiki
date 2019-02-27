@@ -87,7 +87,7 @@ The library also takes into account real-world platforms on which it will be com
 - If your platform is POSIX compliant, then the library will use the functions `sigsetjmp` and `siglongjmp` (instead of `setjmp` and `longjmp`).
 - If the library detects that you are using `pthreads`, it will ask you to enable its thread-safe version.
 
-There are also other goodies, such as a packaged extension (!DevPak) and a compiled HTML (CHM) version of the documentation.
+There are also other goodies, such as a packaged extension (DevPak) and a compiled HTML (CHM) version of the documentation.
 
 ----
 
