@@ -219,7 +219,3 @@ using_memory(buffer, 1024){
 ```
 
 There is already a small set of macros built into the framework which handle standard resources (memory, files) according to this style.
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

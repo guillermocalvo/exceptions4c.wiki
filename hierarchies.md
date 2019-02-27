@@ -43,7 +43,3 @@ try{
 ```
 
 When looking for a match, `catch` blocks are inspected in the order they appear **in the code**. If you place a handler for a superclass before a subclass handler, the second block will be rendered **unreachable**.
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

@@ -88,7 +88,3 @@ The library also takes into account real-world platforms on which it will be com
 - If the library detects that you are using `pthreads`, it will ask you to enable its thread-safe version.
 
 There are also other goodies, such as a packaged extension (DevPak) and a compiled HTML (CHM) version of the documentation.
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

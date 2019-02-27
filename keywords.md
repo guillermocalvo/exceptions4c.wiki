@@ -685,9 +685,5 @@ The semantics of this keyword are the same as for the `throw` keyword.
 - [rethrow](keywords.md#rethrow)
 - [throwf](keywords.md#throwf)
 
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)
-
 [KEYWORD]:
 https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/icons/40x40/keyword.png

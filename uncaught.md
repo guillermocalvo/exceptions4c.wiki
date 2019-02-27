@@ -26,7 +26,3 @@ After the uncaught handler has been executed, either the program or the current 
   - However, if the library is in **thread-safe** mode, then only the **offending** thread will be terminated with a status value `PTHREAD_CANCELED` and the program may continue.
 
 If the canceled thread happens to be the last thread of the application, then the exit status code will be implementation-defined (read `pthread_exit` documentation).
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

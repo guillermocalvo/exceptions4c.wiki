@@ -183,7 +183,3 @@ process.
 The program will also create two files `out.tmp` and `err.tmp` to temporarily
 store the standard output and error for each unit test. These files will be
 deleted when the process is finished.
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

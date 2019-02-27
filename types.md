@@ -280,9 +280,5 @@ These are some of the signals you can handle:
 - [E4C_IGNORE_SIGNAL](macros.md#E4C_IGNORE_SIGNAL)
 - [e4c_default_signal_mappings](variables.md#e4c_default_signal_mappings)
 
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)
-
 [TYPE]:
 https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/icons/40x40/type.png

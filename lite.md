@@ -142,7 +142,3 @@ You may define these **compiler-time** parameters:
 - `NDEBUG`: When defined, exceptions don't store **file/line** information.
 
 **exceptions4c lightweight version** is licensed under the **GNU Lesser General Public License**.
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

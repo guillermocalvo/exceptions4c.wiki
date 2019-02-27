@@ -65,7 +65,3 @@ These are some of the signals you can handle:
  - `SIGTERM` (the signal sent to a process to request its termination)
 
 Obviously, you should conform to the semantics of each signal. Remember to read your platform specifications.
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

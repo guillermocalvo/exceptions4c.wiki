@@ -25,7 +25,3 @@ By Adomas Paltanavičius
 <http://adomas.org/excc/>
 
 There are also [other alternative libraries](alternatives.md).
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

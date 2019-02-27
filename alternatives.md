@@ -58,7 +58,3 @@ Some different implementations of exception handling systems in C are:
   by Paulo H. "Taka" Torrens
 - [**CException** *Simple exception handling in C*](https://github.com/ThrowTheSwitch/CException)
   by [ThrowTheSwitch](http://throwtheswitch.org)
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

@@ -84,7 +84,3 @@ There are many test suites, containing **more than 50 unit tests**. There are al
 This wiki tries to describe in detail all the characteristics of the library. Although the API is simple and self-explanatory, examples and tutorials are provided for ease of use. A fair amount of effort is invested in mantaining all this information up to date.
 
 Besides from the wiki, `exceptions4c` is fully documented, starting with the very source code. It takes a disciplined approach but, as a result, the API documentation can be **automatically generated with [Doxygen](http://www.doxygen.org/)**. It lists all functions, macros, variables and structures you need to know for using `exceptions4c`.
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

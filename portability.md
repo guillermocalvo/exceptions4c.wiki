@@ -68,7 +68,3 @@ At least one argument must be passed right after the format string. The message 
 # Multi-threading
 
 In case your application uses threads, `exceptions4c` relies on pthreads, the **POSIX** application programming interface for writing multithreaded applications. This **API** is available for most operating systems and platforms. You only need to compile the library with the `E4C_THREADSAFE` **compile-time** parameter.
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

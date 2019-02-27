@@ -14,7 +14,3 @@ title: Drawbacks and other notes
  - `AssertionException` cannot be caught whatsoever. In addition, if a `finally` block attempts to `retry` the block when an assertion exception has been previously thrown, the `retry` will not take place.
 
  - Fatal errors regarding the exception handling system (such as attempting to `throw` an exception without a proper context) cannot be handled by the program.
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

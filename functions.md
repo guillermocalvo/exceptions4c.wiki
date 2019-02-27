@@ -367,9 +367,5 @@ ________________________________________________________________
 
 - [e4c_exception_type](types.md#e4c_exception_type)
 
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)
-
 [FUNCTION]:
 https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/icons/40x40/function.png

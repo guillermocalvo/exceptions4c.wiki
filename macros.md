@@ -603,7 +603,3 @@ This macro will become an actual `return` statement if the compiler does not sup
 ## See Also
 
 - [E4C_NORETURN](macros.md#E4C_NORETURN)
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)

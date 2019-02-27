@@ -174,7 +174,3 @@ Using exceptions allows you to design more elegant interfaces. Your functions do
 You need to set up an exception context before calling any of the exception handling functions or **keywords**. You can do it either in a simple code block, throught [`e4c_using_context{...}`](macros.md#e4c_using_context) or in separate parts of the program, by calling [`e4c_context_begin`](functions.md#e4c_context_begin) and [`e4c_context_end()`](functions.md#e4c_context_end).
 
 Try it yourself and have fun using **exceptions4c**!
-
-----
-
-![](https://raw.githubusercontent.com/guillermocalvo/exceptions4c/master/etc/img/logo/exceptions4c_128.png)
