@@ -4,9 +4,9 @@
 
 Featured pages:
 
-- [Features](features)
 - [Home](home)
 - [Intro](nutshell)
+- [Features](features)
 - [Reasons](reasons)
 - [Tutorial](tutorial)
 - [Testing](testing)
