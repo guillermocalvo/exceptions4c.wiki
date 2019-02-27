@@ -1,7 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: An exception handling framework for C
-tags: [ "Featured" ]
+📝: -->
 ---
 
 # Introduction

@@ -1,6 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Multithread support
+📝: -->
 ---
 
 # Multithreading

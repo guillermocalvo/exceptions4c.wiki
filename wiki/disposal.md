@@ -1,6 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Acquiring and disposing resources
+📝: -->
 ---
 
 # Handling Resources

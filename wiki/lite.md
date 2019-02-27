@@ -1,7 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: exceptions4c lightweight version
-tags: [ "Featured" ]
+📝: -->
 ---
 
 # Lightweight Version

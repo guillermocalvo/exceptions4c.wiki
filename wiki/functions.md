@@ -1,7 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Functions exported by exceptions4c.
-tags: [ "Featured"]
+📝: -->
 ---
 
 # `exceptions4c` Functions

@@ -1,6 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Drawbacks and other notes
+📝: -->
 ---
 
 # Drawbacks

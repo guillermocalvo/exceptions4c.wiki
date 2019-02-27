@@ -1,6 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Integrating exceptions4c into external libraries
+📝: -->
 ---
 
 # Integration

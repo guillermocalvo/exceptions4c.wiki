@@ -1,7 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Macros of exceptions4c
-tags: [ "Featured" ]
+📝: -->
 ---
 
 

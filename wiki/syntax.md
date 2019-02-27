@@ -1,6 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Syntax
+📝: -->
 ---
 
 # A Little `Context`

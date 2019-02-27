@@ -1,7 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Reasons for using exceptions4c
-tags: [ "Featured" ]
+📝: -->
 ---
 
 # Why `exceptions4c`?

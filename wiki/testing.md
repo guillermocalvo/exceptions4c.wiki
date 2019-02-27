@@ -1,7 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: testing framework
-tags: [ "Featured" ]
+📝: -->
 ---
 
 The `exceptions4c` testing framework ensures the library's reliability and

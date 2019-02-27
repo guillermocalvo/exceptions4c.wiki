@@ -1,7 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Getting started
-tags: [ "Featured" ]
+📝: -->
 ---
 
 # Getting started

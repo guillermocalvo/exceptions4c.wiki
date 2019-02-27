@@ -1,7 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: exceptions4c in a nutshell
-tags: [ "Featured" ]
+📝: -->
 ---
 
 # What

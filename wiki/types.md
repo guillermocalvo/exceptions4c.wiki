@@ -1,7 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Typedefs, enums and data structures.
-tags: [ "Featured" ]
+📝: -->
 ---
 
 # `exceptions4c` Types

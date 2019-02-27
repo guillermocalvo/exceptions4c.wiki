@@ -1,6 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Credits and previous works
+📝: -->
 ---
 
 # Credits

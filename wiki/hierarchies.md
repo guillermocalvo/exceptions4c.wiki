@@ -1,6 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Exception hierarchies
+📝: -->
 ---
 
 # Exception hierarchies

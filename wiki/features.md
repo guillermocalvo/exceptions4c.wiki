@@ -1,7 +1,7 @@
 ---
-layout: wiki
+📝: <!--
 title: Features of exceptions4c
-tags: [ "Featured" ]
+📝: -->
 ---
 
 # Features of `exceptions4c`
