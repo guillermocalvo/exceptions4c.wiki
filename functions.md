@@ -2,6 +2,7 @@
 📝: <!--
 title: Functions exported by exceptions4c.
 📝: -->
+
 ---
 
 # `exceptions4c` Functions

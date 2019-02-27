@@ -2,6 +2,7 @@
 📝: <!--
 title: Handling signals sent to the process
 📝: -->
+
 ---
 
 # Introduction

@@ -2,6 +2,7 @@
 📝: <!--
 title: exceptions4c in a nutshell
 📝: -->
+
 ---
 
 # What

@@ -2,6 +2,7 @@
 📝: <!--
 title: Exception hierarchies
 📝: -->
+
 ---
 
 # Exception hierarchies

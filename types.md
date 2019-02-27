@@ -2,6 +2,7 @@
 📝: <!--
 title: Typedefs, enums and data structures.
 📝: -->
+
 ---
 
 # `exceptions4c` Types

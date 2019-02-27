@@ -2,6 +2,7 @@
 📝: <!--
 title: Acquiring and disposing resources
 📝: -->
+
 ---
 
 # Handling Resources

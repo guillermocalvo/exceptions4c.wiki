@@ -2,6 +2,7 @@
 📝: <!--
 title: What happens when an exception cannot be caught?
 📝: -->
+
 ---
 
 # Uncaught Exceptions

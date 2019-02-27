@@ -2,6 +2,7 @@
 📝: <!--
 title: Reasons for using exceptions4c
 📝: -->
+
 ---
 
 # Why `exceptions4c`?
