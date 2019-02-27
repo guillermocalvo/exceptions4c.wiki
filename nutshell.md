@@ -24,7 +24,7 @@ Because it's way more convenient to treat errors as exceptions, rather than chec
 
 Cleaning up:
 
-```
+```c
 void * buffer = malloc(1024);
 
 try{
@@ -36,7 +36,7 @@ try{
 
 Ensuring preconditions:
 
-```
+```c
 int stack_pop(Stack * stack){
 
     if(stack->elements == 0){
@@ -51,7 +51,7 @@ int stack_pop(Stack * stack){
 
 Recovering from errors:
 
-```
+```c
 int * pointer = NULL;
 
 try{
@@ -69,7 +69,7 @@ try{
 - `#include "e4c.h"`
 - Create a `e4c_using_context` code block in `main`.
 
-```
+```c
 int main(int argc, char * argv[]){
 
     e4c_using_context(E4C_TRUE){
