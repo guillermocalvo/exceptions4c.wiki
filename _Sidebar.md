@@ -1,11 +1,17 @@
-custom sidebar
+> # 🚧 Notice
+>
+> This wiki is **outdated**.
 
-- one
-- two
-- three
+Featured pages:
 
----
-
-1. `red`
-2. `green`
-3. `blue`
+- [Features](features.md)
+- [Home](home.md)
+- [Intro](nutshell.md)
+- [Reasons](reasons.md)
+- [Tutorial](tutorial.md)
+- [Testing](testing.md)
+- [Lightweight version](lite.md)
+- [Keywords](keywords.md)
+- [Types](types.md)
+- [Macros](macros.md)
+- [Functions](functions.md)
